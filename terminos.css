@@ -1,0 +1,14 @@
+body{
+    font-family: arial,sans-serif;
+    line-height: 1.6;
+}
+.container{
+    width: 80%;
+    margin:20px auto;
+}
+.subtitulos{
+    color: #a93;
+}
+p{
+    word-wrap: break-word; /*hace que el texto se salte la linea */
+}

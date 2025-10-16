@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>fieldset & legend</title>
+</head>
+<body>
+    <h2>Formulario de contacto</h2>
+    <!--Simple Imput-->
+    <form >
+    <fieldset>
+        <legend>Informacion Basica</legend>
+        <div class="form_input">
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" placeholder="Luis Eduardo" id="nombre">
+        </div>
+        <div class="form_input">
+            <label for="correo">Correo</label>
+        <input type="email" placeholder="correo@gmail.com" id="correo">
+        </div>
+        <div class="form_input">
+        <label for="correo">Correo</label>
+        <input type="text" placeholder="Asunto de tu mensaje" id="correo">
+        </div>
+    </fieldset>
+        <!--Select & Optio-->
+        <div class="form_input">
+            <label for="">Tipo de usuario
+            <select name="type-of-user" id="">
+                <option value="user1"> Seguidor/a </option>
+                <option value="user2"> Emopresa </option>
+                <option value="user3"> Otro </option>
+            </select>
+            </label>
+        </div>
+        <!--Datalist & Option-->
+        <div class="form_input">
+            <label for="">Referente
+                <input list="referente" name="referente">
+            <datalist id="referente" name="type-of-user">
+                <option value="user1">Amigo/a</option>
+                <option value="user2">Emopresa</option>
+                <option value="user3">Asociado</option>
+                <option value="user4">Otro</option>
+            </datalist>
+            </label>
+        </div>
+        <!--TextArea-->
+        <div class="form_input">
+            <label for="comentario">Comentario</label>
+            <textarea placeholder="Deja tu comentario" id="comentario"></textarea>
+        </div>
+        <!--CheckBo-->
+        <div class="form_input">
+            <label for="terminos">Acepto <a href="terminos.html" target="blank">Terminos y Condiciones</a></label>
+            <input class="checkbox" type="checkbox" id="terminos"> 
+        </div>
+    </form>
+</body>
+</html>
